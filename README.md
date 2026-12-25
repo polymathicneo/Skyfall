@@ -27,7 +27,7 @@
 
 ```mermaid
 flowchart TD
-    User["Voice / Text Input (EN · नेपाली · Romanized)"] --> Barge{"Barge-In / Safety Override\n(Esc · Mouse >25px · roka)"}
+    User["Voice / Text Input (English / Nepali / Romanized Nepali)"] --> Barge{"Barge-In / Safety Override\n(Esc · Mouse >25px · roka)"}
     Barge --> Router["Skyfall Runtime (run_gpu_live.py)"]
     Router --> T0["Tier 0: Instant Reflex\n(<50 ms · $0 · 0 screenshots)"]
     Router --> T1["Tier 1: Warm Win32 UIA\n(35–140 ms · $0 · 0 screenshots)"]
@@ -223,4 +223,4 @@ ruff check tests\test_gemini_live_transports.py
 
 ## License
 
-Private personal repository — add a license file before making the repository public.
+No license file is currently attached. Add a `LICENSE` file (for example, MIT or Apache-2.0) to define redistribution terms.
