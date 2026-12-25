@@ -1,0 +1,44 @@
+# Virtual environments
+.venv/
+.venv-gpu/
+venv/
+env/
+ENV/
+
+# Environment variables & secrets (NEVER commit)
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+*.secret
+*.secret.*
+*.token
+secrets/
+credentials*
+
+# Python & tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# Runtime state, logs, scratch & screen/audio captures
+.runtime/
+runtime/
+scratch/
+*.log
+*.png
+*.jpg
+*.jpeg
+*.wav
+*.mp3
+.DS_Store
+Thumbs.db
+
+# Local internal handoff notes
+Master Plan and Prompt.txt
